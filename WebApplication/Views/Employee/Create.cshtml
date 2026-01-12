@@ -1,0 +1,31 @@
+﻿@{
+    ViewBag.Title = "Create Employee";
+}
+
+@if (ViewBag.Error != null)
+{
+    <p style="color:red">@ViewBag.Error</p>
+}
+<h2>Create Employee</h2>
+
+<form method="post" action="/Employee/Create">
+    <div>
+        <label>Name</label><br />
+        <input type="text" name="Name" />
+    </div>
+
+    <div>
+        <label>Email</label><br />
+        <input type="email" name="Email" />
+    </div>
+
+    <div>
+        <label>Department</label><br />
+        <input type="text" name="Department" />
+    </div>
+
+    <br />
+
+    <button type="submit">Save</button>
+    <a href="/Employee/List">View Employee List</a>
+</form>
